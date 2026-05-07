@@ -12,6 +12,7 @@ A curated list of awesome OpenTelekomCloud (OTC) guides, libraries, tools, and r
     * [Useful OTC Helm Charts](#useful-otc-helm-charts)
     * [SDKs](#sdks)
     * [CCE](#cce)
+    * [AI & LLM Tools](#ai--llm-tools)
   * [Community Posts](#community-posts)
     * [Events](#events)
     * [Blogs](#blogs)
@@ -55,6 +56,10 @@ A curated list of awesome OpenTelekomCloud (OTC) guides, libraries, tools, and r
 - [cce-storage-classes](https://github.com/iits-consulting/charts/tree/main/charts/otc-storage-classes) - auto create storage classes which are encrypted by default
 - [rds-auto-init](https://github.com/iits-consulting/charts/blob/main/charts/db-init/README-OTC.md) - manage your databases, schemas, users and permissions by infrastructure as code
 - [otc-nginx-ingress-example](https://github.com/iits-consulting/otc-nginx-ingress-example) - An example of setting up an NGINX ingress in an OTC Kubernetes cluster.
+
+### AI & LLM Tools
+
+- [otc-pricing-mcp](https://github.com/seaser0/otc-pricing-mcp) — MCP server for the OTC Price Calculator API. Exposes 7 tools for pricing queries, compute flavor search, and cost estimation across eu-de, eu-nl, and eu-ch2 to any MCP-compatible LLM client.
 
 ## Community Posts
 
